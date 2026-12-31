@@ -1,0 +1,8 @@
+{
+  "name": "mineimator-films",
+  "description": "Minecraft animated films in Mine-imator, made by Claude",
+  "owner": { "name": "booltian", "url": "https://github.com/booltian" },
+  "plugins": [
+    { "name": "mineimator-films", "source": "./", "description": "Story, set, acting, camera, sound and render of Minecraft films in Mine-imator" }
+  ]
+}
