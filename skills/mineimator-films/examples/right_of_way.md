@@ -71,6 +71,7 @@ The rest are gameplay and dances (Lava Chicken). A chicken with right of way was
 | Draft 3 | 17 of 20 | place 2, goal 2, jokes 2, bodies 1 (Steve slides a little in the pile-up), faces 2, camera 1 (the chicken is small in the wide side shots), light 2, sound 1 (nobody has listened yet), ending 2, fair play 2 |
 | Draft 4, 5 | | The legs turn out at the squawk, or the chicken floats when seen from the side. The heads go slower and softer (note on draft 4) |
 | Final | | 1920x1080, 808 frames, loudest -3.9 dB, no black or frozen part |
+| Draft 6, final 2 | everybody floated one pixel above the path (seen by the user in the finished film) | The land is one unit higher, those on grass went up with it, and Steve steps aside less far, or his shoe is in the grass |
 
 ## Notes on version 1, with the goose
 The first version had a goose from a mod in the lead. The mod's shop page said MIT, its own page said that models and sounds are only for work on that mod: so the part went to an animal of the game. What was learnt with it still counts:
@@ -81,6 +82,7 @@ The first version had a goose from a mod in the lead. The mod's shop page said M
 - The chick's peep was 20 dB quieter than all the rest: five times at once
 
 ## What I learnt
+- A path is one unit lower than grass. One pixel is enough: the shadow comes off the feet, and somebody sees it
 - A head that jerked forwards on every step, within one frame, looked like a mistake (note on draft 4). Now it goes 1 forwards and 1 back, soft, once in 8 frames.
 - A new actor needs new acting, not the old one's: a goose stretches its neck, a chicken puffs itself up, jerks, and looks with one eye. Look at what the animal really does, then make it bigger
 - `sca` on the chicken's body makes head and wings grow with it, and the thin legs stay: that is a puffed-up hen. `sca_z` on the legs, with the body as much higher, puts it on its toes. The head comes off the body when it is pushed more than 1 unit forward

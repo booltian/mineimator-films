@@ -29,6 +29,7 @@ Fog far away (`bg_fog_distance=5200`), `bg_ground_show=False`.
 
 ## Rules learnt the hard way
 - **Nothing floats.** Real ground is never flat. `land.level()` first, then the set at the returned height + 1. Look along the ground from low down, not from above. Made land is bigger than you asked for, because `Land.blank` goes out to whole chunks: always read and write at `[z - land.z0, x - land.x0]`, and let the set stop with an error if a trunk is not on the ground (last lines of `wood` in `snowy_wood.py`).
+- **A path is one unit lower than grass**, and so is farmland. Grass is at 0, so whoever walks on a path is at -1, or he floats one pixel above it and his shadow lies apart from his feet. When nearly everybody is on the path, raise the land by one unit instead, and those on grass with it (`right_of_way.py`). `check` reports who floats. It doesn't see a shoe that goes into the edge of the grass beside the path: look at the feet in full size.
 - **No stone under the grass.** `level()` moves soil only. Don't dig deeper by hand.
 - **Logs stand up.** `state("oak_log")` is upright. A log on its side means the block settings got lost.
 - **Two surfaces at one height flicker.** Lift the upper one by .02 (blocks) or .2 (units), or take the lower one away.
