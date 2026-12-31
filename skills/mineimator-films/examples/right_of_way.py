@@ -25,6 +25,7 @@ TALL = h > w  # upright, for Shorts: the same acting, other cameras
 p = Project("Right of way chicken tall" if TALL else "Right of way chicken", w, h, 24, "balanced")
 PACKS = work() / "packs"
 END = 808
+GRASS = 1  # height 0 is the top of the path, and a path is one unit lower than grass: whoever stands beside it stands this high
 
 
 def mc(name, frame, volume=1.0, pitch=1.0, **piece):
@@ -38,7 +39,7 @@ if not fresh(LAND, village.__file__):
     village.village(front=TALL).save(LAND)
 if not (PACKS / "flat.zip").is_file():
     village.flat_pack(PACKS / "flat.zip")
-p.world(LAND, (village.X0, 66, village.Z0), (village.X1, 125, village.Z1), origin=(0, village.TOP + 1, 0))
+p.world(LAND, (village.X0, 66, village.Z0), (village.X1, 125, village.Z1), origin=(0, village.TOP + 1.001 - GRASS / B, 0))  # .001: the game draws its mobs that far above the ground too, else a chicken's flat feet vanish in the path
 p.data["background"]["sky_clouds_mode"] = "flat"
 p.sky().key(0, bg_ground_show=False, bg_sky_time=-39, bg_sky_rotation=-32, bg_sunlight_strength=1.25, bg_sky_color="#2A84FF", bg_ambient_color="#4A62A8",
             bg_fog_custom_color=True, bg_fog_color="#86E6FF", bg_fog_custom_object_color=True, bg_fog_object_color="#38ACF5",
@@ -170,7 +171,7 @@ def line(f0, f1, x0, x1, *who, stop=True):
 def watch(f0, f1, x, a, b):
     """The villager behind the fence: his head goes along with them."""
     neutral(villager, f0)
-    cut(villager, f0, visible=True, pos_x=x * B, pos_y=-6.6 * B, pos_z=0, rot_z=0)
+    cut(villager, f0, visible=True, pos_x=x * B, pos_y=-6.6 * B, pos_z=GRASS, rot_z=0)
     villager["head"].key(f0, "easeinoutsine", rot_z=a).key(f1 - 1, rot_z=b)
 
 
@@ -209,7 +210,7 @@ def march(f0, steps, level, tiny=False):
 
 
 # 0-64 the chicken, and the chick that has to get out of its way
-villager.at(-8.6 * B, -6.6 * B, 0, rot_z=0)
+villager.at(-8.6 * B, -6.6 * B, GRASS, rot_z=0)
 stare.pose(0, "proud", over=0)
 walk(hen, 0, 64, -20.4, -20.4 + 64 * V, stop=False)
 CX = -15.9
@@ -219,7 +220,7 @@ for f in (4, 14, 26):
     mc("random/click", f + 3, .12, 2)
 chick.key(34, "easeoutquad").key(37, rot_x=-14)
 mc("mob/chicken/baby_chicken/ambient1", 37, .7)
-chick.key(39, rot_x=0).curve(40, 47, hop((CX * B, .1 * B, 0), ((CX + .5) * B, 2 * B, 0), 11)).key(47, rot_z=-20).key(52, rot_z=20)
+chick.key(39, rot_x=0).curve(40, 47, hop((CX * B, .1 * B, 0), ((CX + .5) * B, 2 * B, GRASS if TALL else 0), 11)).key(47, rot_z=-20).key(52, rot_z=20)  # where it lands, the wide village has a worn piece of path
 mc("mob/chicken/say3", 30, .8, .8)
 cut(chick, 64, visible=False)
 
@@ -326,7 +327,7 @@ march(286, 9, 2)
 # 322-430 the enderman
 line(322, 340, 8 - 18 * V, 8, hen, steve, creeper)
 if TALL:  # the camera stands where he is
-    steve.key(371, "instant").key(372, "instant", pos_x=4 * B, pos_y=3 * B).key(400, pos_x=(8 - BEHIND[steve]) * B, pos_y=0)
+    steve.key(371, "instant").key(372, "instant", pos_x=4 * B, pos_y=3 * B, pos_z=GRASS).key(400, pos_x=(8 - BEHIND[steve]) * B, pos_y=0, pos_z=0)
 neutral(ender, 322)
 cut(ender, 322, visible=True, pos_x=10.3 * B, pos_y=0, pos_z=0, rot_z=270)
 ender["mouth"].key(344), ender["mouth"].key(350, rot_x=34)
@@ -383,7 +384,7 @@ UP = 508
 pose(golem, UP - 1, right_arm=dict(rot_x=0), left_arm=dict(rot_x=0), head=dict(rot_x=0))
 pose(golem, UP + 7, "easeoutquad", right_arm=dict(rot_x=-165), left_arm=dict(rot_x=-165), head=dict(rot_x=22))
 mc("mob/irongolem/throw", UP, .9, .8)
-steve.key(500, "instant", visible=False).key(526, "instant", visible=True, pos_y=3 * B, pos_x=(GX - 4) * B).key(532, pos_y=0, pos_x=(GX - 1.6) * B)  # the camera stands where he is: he waits behind it
+steve.key(500, "instant", visible=False).key(526, "instant", visible=True, pos_y=3 * B, pos_z=GRASS, pos_x=(GX - 4) * B).key(532, pos_y=0, pos_z=0, pos_x=(GX - 1.6) * B)  # the camera stands where he is: he waits behind it
 pose(steve, UP, right_arm=(0, 0), left_arm=(0, 0), head=dict(rot_x=0), body=(0, 0))
 pose(steve, UP + 8, right_arm=dict(rot_x=-114, rot_z=7, bend_angle_x=12), left_arm=dict(rot_x=-114, rot_z=-7, bend_angle_x=12), head=dict(rot_x=25), body=(18, 0))
 face.pose(UP).pose(UP + 6, eyes=.9, lids=1, brow=-22, mouth=(3, 1))
@@ -430,13 +431,13 @@ for f, side in ((660, 1), (674, -1)):  # as before, only now the chicken is the 
     mc("step/gravel2", f + 6, .3, 1.5), mc("mob/chicken/baby_chicken/step", f + 10, .5)
 PEEP = 690
 chick.key(PEEP - 5, "easeoutquad").key(PEEP - 1, "easeoutquad", rot_x=12, sca_z=.78, sca_x=1.12, sca_y=1.12)  # breath in
-chick.key(PEEP + 1, "easeinquad", rot_x=-24, sca_z=1.2, sca_x=.94, sca_y=.94, pos_z=3).key(PEEP + 4, "easeoutquad", pos_z=0, rot_x=-24, sca_z=1, sca_x=1, sca_y=1).key(PEEP + 7).key(PEEP + 12, rot_x=0)
+chick.key(PEEP + 1, "easeinquad", rot_x=-24, sca_z=1.2, sca_x=.94, sca_y=.94, pos_z=3).key(PEEP + 4, "easeoutquad", pos_z=.2, rot_x=-24, sca_z=1, sca_x=1, sca_y=1).key(PEEP + 7).key(PEEP + 12, rot_x=0, pos_z=0)  # .2: leaning back it stands on its heels, at 0 they are in the path
 for _ in range(5):  # the file is a quiet one, and this is the punch line
     mc("mob/chicken/baby_chicken/ambient2", PEEP, 1, 1.1)
 BOW = 703  # a moment to take it in
 beak.key(PEEP + 1, "instant", visible=False)
 fallen = p.block("flower", label="Poppy that falls", type="poppy").key(0, "instant", visible=False, rot_x=80, rot_z=165, sca_x=.75, sca_y=.75, sca_z=.75)
-fallen.key(PEEP + 1, "instant", visible=True, pos_x=(STOP + .6) * B, pos_y=-.65 * B, pos_z=11).key(698, "easeinquad").key(703, pos_x=(STOP + 1.1) * B, pos_y=(-.05 if TALL else -1.1) * B, pos_z=.8).key(715, "instant").key(716, visible=False)  # out of the open beak
+fallen.key(PEEP + 1, "instant", visible=True, pos_x=(STOP + .6) * B, pos_y=-.65 * B, pos_z=11).key(698, "easeinquad").key(703, pos_x=(STOP + 1.1) * B, pos_y=(-.05 if TALL else -1.1) * B, pos_z=1.8).key(715, "instant").key(716, visible=False)  # out of the open beak
 stare.pose(PEEP + 1, "shocked", open=.4)
 still(PEEP), bird(PEEP + 3, "easeoutquad", lean=-18, nod=6, fwd=-1, out=50), still(BOW)
 hen.key(BOW).curve(BOW + 1, BOW + 6, hop((hen.last["POS_X"], hen.last["POS_Y"], 0), (hen.last["POS_X"], (.55 if TALL else .8) * B, 0), 4))  # aside. For this one
