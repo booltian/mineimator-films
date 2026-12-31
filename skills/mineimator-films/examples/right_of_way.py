@@ -243,7 +243,7 @@ def dodge(m, f0, side, high=2, wide=.9, frames=6):
 
 face.pose(90, gaze=(0, -.5), mouth=(2.6, 0), eyes=1)
 for f, side in DODGE:
-    dodge(steve, f, side, wide=.65 if TALL else .9), dodge(hen, f + 5, side, 3, wide=.65 if TALL else .9)
+    dodge(steve, f, side, wide=.65 if TALL else .75), dodge(hen, f + 5, side, 3, wide=.65 if TALL else .75)
     mc("step/gravel2", f + 6, .35), mc("step/gravel3", f + 11, .3, 1.5)
 face.pose(100).pose(104, brow=-14, gaze=(0, -.7), mouth=(1.6, 0)).pose(108).pose(112, brow=8, lids=.35, mouth=(2, 0))
 pose(steve, 113, head=dict(rot_x=0, rot_y=0)), pose(steve, 118, head=dict(rot_x=10, rot_y=0))
