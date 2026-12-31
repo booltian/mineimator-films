@@ -87,7 +87,7 @@ def hold(f, mob, *parts):
 
 def cut(mob, f, **values):
     """Jump to a new place between two frames."""
-    if values.get("visible") and not mob.last["VISIBLE"] and last(mob) < f - 2:  # switched on at a camera cut, it would be missing for one frame
+    if values.get("visible") and not mob.last["VISIBLE"] and last(mob) < f - 2:  # with a texture pack, what is switched on for the first time comes one frame late
         mob.key(f - 2, "instant", **values)
     if last(mob) < f:
         mob.key(f - 1, "instant")
