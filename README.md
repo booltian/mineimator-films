@@ -7,6 +7,9 @@ builds the set, acts the mobs with moving faces, places camera, light and sound,
 > **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 > Made by [booltian](https://github.com/booltian), who is responsible for it. Contact: [booltian.projects@proton.me](mailto:booltian.projects@proton.me). Bugs: the [issues page](https://github.com/booltian/mineimator-films/issues).
 
+![Steve kicks a piglin down, smiles at his golden carrot, shakes hands with the loser, whose other hand reaches for the carrot, and bites into nothing; the piglin runs off with it, laughing, and Steve runs after him](docs/golden_carrot.webp)
+*The golden carrot, 9 of its 24 seconds, here without the sound: [`examples/golden_carrot.py`](skills/mineimator-films/examples/golden_carrot.py)*
+
 ![Nine frames of the class photo lesson: an enderman who can't be looked at, a slime in front of the lens, burning undead, a pumpkin against staring, and the one photo that worked](docs/photo.jpg)
 *The class photo, 23 s, in a school hall above a village, made with this skill from start to end: `examples/mob_photo.py`*
 
