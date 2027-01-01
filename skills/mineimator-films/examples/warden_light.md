@@ -6,7 +6,7 @@
 
 ## Research
 Three tutorials gave the tools: [bWater's Studio](https://www.youtube.com/watch?v=UmvYD5Wo0V8) (a light beam out of a see-through card that only glows, beside a real spotlight) and [SharpWind](https://www.youtube.com/watch?v=Q7H78ANxC94) (a soft card over every flame; warm on the figure, cold behind it) and [Meisner studio](https://www.youtube.com/watch?v=MlXA7M8J5-0) (light edges).
-Stills of well-known warden and ender dragon films all show the same thing: a dark monster is an outline before something bright and coloured, with its own glowing spots and a little of the opposite colour.
+Stills of well-known warden and ender dragon films all show the same thing: a dark monster is an outline before something bright and colored, with its own glowing spots and a little of the opposite color.
 
 ## The light, from most to least important
 | Lamp | What is seen burning | Values |
@@ -32,7 +32,7 @@ Sun black, ambient `#0B1A24`, fog `#07222B` from 300 to 3000 units. Academy, exp
 | City 2 | the portal did not shine at all: a glow card with mist stood in front of it. Later the beam cut a corner off it: the portal is a plain bright card now |
 | Draft 1 | taken as it was, first final render |
 | Draft 2 | light edges tried on him. With `subsurface=.5` the arm on the left of the picture burnt out, because the beam shines through it too: .3 |
-| The user, draft 2 | "Calmer feelers": they are thin as paper and had turned white all over. They no longer take `subsurface` from him; own light and colour unchanged |
+| The user, draft 2 | "Calmer feelers": they are thin as paper and had turned white all over. They no longer take `subsurface` from him; own light and color unchanged |
 | Draft 3 | second final render |
 
 ## What I learnt

@@ -60,7 +60,7 @@
 | First render | 17 | The flash showed the sky while it faded: white until the cut. The film ran on to frame 999 because of one hidden key: `check` finds that now. The green A+ vanished on the green slime: red, on the blue |
 | Second render | 17 | Behind the slime you saw sky and meadow, not the class: render depth 1. In nearly every shot, so the whole film once more |
 | Third render | 18 | In the very last frame the hall was hidden already: frame cut off, script corrected |
-| The user's notes on the third | | Very funny, but: Steve stood in the step (moved, and `check` finds that now); a flat world behind the windows (a real landscape with a school and a village); the last photo cut through the title and sat off centre (title goes away, photo centred on the board) |
+| The user's notes on the third | | Very funny, but: Steve stood in the step (moved, and `check` finds that now); a flat world behind the windows (a real landscape with a school and a village); the last photo cut through the title and sat off center (title goes away, photo centered on the board) |
 
 Score of the final: place 2, goal 2, jokes 2, bodies 1 (the two walks are short and simple), heads 2, camera 2, light 2, sound 1 (nobody has listened yet), ending 2, fair play 2: **18 of 20**
 

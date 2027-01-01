@@ -90,7 +90,7 @@ Write under "What I learnt" in `film.md` every number that was new.
 - **Look at pictures, don't trust numbers.** A pose that is right on paper is often inside a wall.
 - **The look:** simple block sets, Minecraft's own mobs, stiff limbs, plain light. Effects only where they carry the joke.
 - **CC0 sound**, unless the user wants Minecraft's own sounds or brings files they may use. Game sounds never go into a repository.
-- **Mods, packs, skins and maps by others** keep their own licence: `references/mods-textures-worlds.md` says how to check. Ask before every download.
+- **Mods, packs, skins and maps by others** keep their own license: `references/mods-textures-worlds.md` says how to check. Ask before every download.
 - **Never post or upload** anything yourself unless the user asks for exactly that.
 - **Never overwrite** a finished film: give every render a new name.
 - **Rebuilding overwrites the project**, with any change the user made by hand in Mine-imator. Ask if they did.

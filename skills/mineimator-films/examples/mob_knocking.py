@@ -41,7 +41,7 @@ def cut(mob, f, **values):
     mob.key(max(f - 1, max(map(int, mob.d["keyframes"]))), "instant").key(f, **values)
 
 
-# 1. The place: a real valley, levelled, with a village grown round the school. The film looks west, so right is north
+# 1. The place: a real valley, leveled, with a village grown round the school. The film looks west, so right is north
 worlds = Path("worlds")
 coast = worlds / "coast-1.21/region"  # a real landscape of your own; without it the land is flat
 ox, oz, top = -574, -708, 97

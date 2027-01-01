@@ -8,7 +8,7 @@
 ## Research
 | Film, link | Where people replay | What I take over |
 |---|---|---|
-| [Blue Monkey, Steve the Chicken](https://www.youtube.com/watch?v=EfUt81EgN9M) | 21 s, 123 s (the end) | the look: hard sun, flat colours, yellow path, far houses in blue; two sides and the cut to the reaction |
+| [Blue Monkey, Steve the Chicken](https://www.youtube.com/watch?v=EfUt81EgN9M) | 21 s, 123 s (the end) | the look: hard sun, flat colors, yellow path, far houses in blue; two sides and the cut to the reaction |
 | [Blue Monkey, OM NOM NOM](https://www.youtube.com/watch?v=ea0wr94f0yM) | 32 s, 69 s | the same thing again, each time bigger |
 | [Blue Monkey, Don't Dig Down](https://www.youtube.com/watch?v=TSsHG7p0jjU) | 34 s, 40 s | warned, does it anyway; the start comes back at the end |
 

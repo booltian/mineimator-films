@@ -44,15 +44,15 @@ def hold(mob, f, ease="easeinoutquad", parts=("body", "head", "right_arm", "left
 yard, worlds = p.folder("Yard"), Path("worlds")
 coast = worlds / "coast-1.21/region"  # a real landscape of your own; without it the land is flat
 if stone:
-    centre, turn, box = (-568, -722), -124, ((-880, 60, -768), (-512, 218, -430))
+    center, turn, box = (-568, -722), -124, ((-880, 60, -768), (-512, 218, -430))
     look, right = (math.sin(math.radians(turn)), -math.cos(math.radians(turn))), (math.cos(math.radians(turn)), math.sin(math.radians(turn)))
     mx, mz = (arena.X0 + arena.X1 + 1) / 2, (arena.Z0 + arena.Z1 + 1) / 2  # the fight is not in the middle of the arena
-    ox, oz = (round(c - mx * a + mz * b) for c, a, b in zip(centre, right, look))
+    ox, oz = (round(c - mx * a + mz * b) for c, a, b in zip(center, right, look))
     if not fresh(worlds / "arena/region", arena.__file__):
         arena.build().save(worlds / "arena/region")
     if not fresh(worlds / "arena-land/region", arena.__file__, __file__, coast):
         land = Land(coast) if coast.is_dir() else Land.flat(-880, -768, -512, -430, 98)
-        assert land.level(centre, (20, 18), turn, blend=20, clear=(18, 16)) == 98
+        assert land.level(center, (20, 18), turn, blend=20, clear=(18, 16)) == 98
         grow(land, "village/plains/town_centers", (-609, -694), seed=0, depth=5, reach=45, step=5, keep=[(-594, -748, -542, -696)])
         for x in range(-600, -536):  # the arena brings its own floor
             for z in range(-754, -690):

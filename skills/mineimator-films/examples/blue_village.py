@@ -90,7 +90,7 @@ LIGHTER = {"grass_block_top": (1.3, 1.22, 1.0), "grass_block_side_overlay": (1.3
 
 
 def flat_pack(out):
-    """A resource pack with every block of the user's own Minecraft in 3 to 4 plain colours: noise goes, lines stay."""
+    """A resource pack with every block of the user's own Minecraft in 3 to 4 plain colors: noise goes, lines stay."""
     def plain(img):
         img = img.convert("RGBA")
         a = np.array(img.getchannel("A"))
@@ -100,17 +100,17 @@ def flat_pack(out):
         n = 3
         rgb = np.array(img.convert("RGB"))
         flat = Image.fromarray(rgb[seen].reshape(1, -1, 3)).quantize(n, Image.Quantize.MEDIANCUT, kmeans=3)
-        colours, idx = np.array(flat.getpalette()[:n * 3]).reshape(-1, 3), np.full(a.shape, -1)
+        colors, idx = np.array(flat.getpalette()[:n * 3]).reshape(-1, 3), np.full(a.shape, -1)
         idx[seen] = np.array(flat).ravel()
-        for _ in range(2):  # a pixel alone among others takes their colour
+        for _ in range(2):  # a pixel alone among others takes their color
             old = idx.copy()
             for y, x in zip(*np.nonzero(seen)):
                 near = [old[(y + dy) % a.shape[0], (x + dx) % a.shape[1]] for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0))]
                 if near.count(old[y, x]) < 2:
                     c, k = Counter(v for v in near if v >= 0).most_common(1)[0] if any(v >= 0 for v in near) else (old[y, x], 0)
                     idx[y, x] = c if k > 1 else old[y, x]
-        colours = colours.mean(0) + .7 * (colours - colours.mean(0))  # calmer
-        new = colours[idx.clip(0)].astype(np.uint8)
+        colors = colors.mean(0) + .7 * (colors - colors.mean(0))  # calmer
+        new = colors[idx.clip(0)].astype(np.uint8)
         return ImageEnhance.Color(Image.merge("RGBA", (*Image.fromarray(new).split(), Image.fromarray(a)))).enhance(1.12)
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w") as z:

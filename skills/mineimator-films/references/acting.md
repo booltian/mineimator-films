@@ -56,7 +56,7 @@ Two kinds; pick one per film:
 
 | Kind | Looks like | Take it for |
 |---|---|---|
-| `Face(mob, "#skin colour")` | flat cubes, a square mouth | the old Monster School look, wide shots |
+| `Face(mob, "#skin color")` | flat cubes, a square mouth | the old Monster School look, wide shots |
 | `PaintedFace(mob)` | painted, every mob its own eyes and mouth, or one of eight styles for all; 24 feelings, talks; `depth=True` for holes and lids in a close-up of people, zombies, skeletons, piglins, villagers | close-ups, dialogue, jokes that live on a face |
 
 **Painted:** `f.pose(24, "scared")`, `f.blink(60)`, `end = f.say(90, "Boom.")`. All styles, feelings and values: `guide("painted")`. Choosing a style: `pixel` stays closest to Minecraft; `block` is the look of most face rigs, square eyes and thick brows; `cartoon` reads from furthest away; `comic` for slapstick; `anime` for drama played too big; `dots` for cute; `horror` once, for the turn; `screen` for robots.
@@ -70,7 +70,7 @@ Two kinds; pick one per film:
 - One extreme (`love`, `dizzy`, `dead`, `vein`) per scene.
 
 **Cubes:**
-`f = Face(mob, "#skin colour")` for human, zombie and skeleton heads; key it with `f.pose(frame, ...)`.
+`f = Face(mob, "#skin color")` for human, zombie and skeleton heads; key it with `f.pose(frame, ...)`.
 
 | Feeling | Values |
 |---|---|

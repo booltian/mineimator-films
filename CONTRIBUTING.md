@@ -21,4 +21,4 @@ Not sure? Take either one. Say what you asked Claude for, what you got, and what
 - Minecraft's own mobs, blocks and sounds by name only, never as files. No mods, packs, skins, maps or music by other people. Sounds in `sounds/` must be CC0, with a line in `LICENSES.md`.
 - No video files in the repository; link the film in the pull request.
 
-Your contribution is published under the [MIT licence](LICENSE), like the rest. Be kind to each other.
+Your contribution is published under the [MIT license](LICENSE), like the rest. Be kind to each other.

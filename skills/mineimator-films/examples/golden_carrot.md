@@ -28,8 +28,8 @@ Timing taken over from fight videos: about a third of a second held back before 
 | | Score | The three worst problems, then what was done |
 |---|---|---|
 | Draft 1 | 15 | flowers in front of the lens: own copy of the village without them. A kick from too near: leg on our side, more distance. Hands that did not meet: nearer |
-| Draft 2 | 17 | the user: hands look off, two colours in one pupil |
-| Draft 3 | 18 | rebuilt hands, pupils in one colour, the hands really meet in the handshake |
+| Draft 2 | 17 | the user: hands look off, two colors in one pupil |
+| Draft 3 | 18 | rebuilt hands, pupils in one color, the hands really meet in the handshake |
 | Draft 4 | 18 | fingers 1 pixel thick, a clean hole for the handle. The user saw in a still that the hand goes into his cheek at the bite |
 | Draft 5, 6 | 18 | the bite stops in front of the mouth; cover, duck, swing, hook, uppercut and overhead blow no longer cut into the head |
 | Draft 7 | 18 | Steve with hair and a red cape, the piglin with a coat and a purple scarf. The coat still flapped right after a cut: clothes now hang at rest there |

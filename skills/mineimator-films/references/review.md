@@ -21,7 +21,7 @@ Ask for the frames that can go wrong, not evenly spaced ones: contacts, doorways
 6. **Is the joke in the picture**, large and in the light, without anything in front of it?
 7. **Left behind**: smoke from the shot before, a hidden thing floating in, a pose from the last beat?
 8. **Text** spelt right, not mirrored, long enough to read (1 s for 2 words)?
-9. **Pictures and signs**: centred on their board, the same edge on all four sides, nothing older showing from under them?
+9. **Pictures and signs**: centered on their board, the same edge on all four sides, nothing older showing from under them?
 10. Does the cut keep left and right?
 
 Use `high` for the last look only: it takes longer, but shows the real shadows. Look at **every close-up of a face** with it before the final render: smudges from grazing sun show in neither a draft nor a plain preview.

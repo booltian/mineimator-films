@@ -53,10 +53,10 @@ If you had added the server by hand before you got the plugin, run `claude mcp r
 | "Give me ideas for a mob school lesson" | three pitches with their endings, after a look at what exists |
 | "A 10 second vertical Short with a chicken and a zombie" | 1080x1920, moving faces, a bright blue sky and a soft, blurred background |
 | "A villager and a creeper argue, with anime faces" | painted faces: eight styles, 24 feelings, mouths that talk |
-| "A fight between two endermen in my own world" | your world, copied and levelled; the original is not touched |
+| "A fight between two endermen in my own world" | your world, copied and leveled; the original is not touched |
 | "A film with a mob from my mod, in a bright village" | the mod's model as an actor, with the sounds it brings along, and a word about what its makers allow |
 | "Use the real Minecraft sounds" | creeper hiss, hurt sounds, doors and more from your own game |
-| "Use my skin and this texture pack" | both, and a word about the pack's licence |
+| "Use my skin and this texture pack" | both, and a word about the pack's license |
 | "The enderman should wait longer before he runs" | only that shot is rendered again |
 
 ## What's inside `skills/mineimator-films`
@@ -78,7 +78,7 @@ If you had added the server by hand before you got the plugin, run `claude mcp r
 ## Joining in
 Bug reports, ideas and code are welcome: [CONTRIBUTING.md](CONTRIBUTING.md) says how.
 
-## Licence
+## License
 Code and texts: MIT, see [LICENSE](LICENSE). Sounds: CC0, see `sounds/LICENSES.md`. The films you make are yours; for posting them, Mojang's
 [usage guidelines](https://www.minecraft.net/en-us/usage-guidelines) apply.
 Not connected to the makers of Mine-imator or any film named in the references either.

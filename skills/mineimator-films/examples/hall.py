@@ -104,7 +104,7 @@ def campus(coast):
 
 
 def _tex(color, *marks, noise=9):
-    """A 16x16 picture: one colour, a little uneven, with rectangles (x0, y0, x1, y1, colour)."""
+    """A 16x16 picture: one color, a little uneven, with rectangles (x0, y0, x1, y1, color)."""
     rnd, img = random.Random(color), Image.new("RGB", (16, 16), color)
     for x in range(16):
         for y in range(16):
