@@ -32,7 +32,7 @@
   - about as loud as the steps and 6 dB under the effects. No hole of more than half a second, unless it is the joke
 - **An animal Minecraft doesn't have** (goose, duck): the mod that brings the model often brings its sounds too, under `assets/<mod>/sounds`. Read the mod's own page: models and sounds can have other terms than its code.
 - **Long sounds end with their moment.** Some of Minecraft's go on and swell: an enderman's stare is 14.5 s, loudest after 9, and rolls over every scene that follows. `p.sound(..., start=3, length=1.6, fade=.25)` keeps the piece you want. `check` names every sound over 3 s: explain each one or cut it.
-- **Music** the same way (`start`, `length`, `fade=2`), or the film gets as long as the song. Volume .3 to .4 under effects.
+- **The film ends with its last sound**, not with its last key. Cut music the same way (`start`, `length`, `fade=2`), or the film gets as long as the song; volume .3 to .4 under effects. A short sound counts too: a step of .4 s on the last frame adds 9 frames in which nobody moves. `check` names the sound that ends last: start it earlier, cut it, or keep it if the end should fade out.
 - More free effects: [Kenney](https://kenney.nl/assets?q=audio) (all CC0) and [Freesound](https://freesound.org) with the CC0 filter. Ask before downloading, and add each one to a license list.
 - Voices: make short samples first and let the user pick; use only a voice whose license allows it.
 - You can't hear the result. Say so, and ask the user to listen once with headphones.

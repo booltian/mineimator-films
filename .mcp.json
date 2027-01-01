@@ -2,7 +2,7 @@
   "mcpServers": {
     "mineimator": {
       "command": "uvx",
-      "args": ["mineimator-mcp@1.35.1"]
+      "args": ["mineimator-mcp@1.35.2"]
     }
   }
 }
