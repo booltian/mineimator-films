@@ -12,6 +12,7 @@ Not sure? Take either one. Say what you asked Claude for, what you got, and what
 
 ## Changes to the method
 - Fork the repository, work on a branch, and keep a change about one thing.
+- To try your copy: `claude --plugin-dir C:\path\to\your\clone` in the folder for your films. It counts for that one session.
 - Write down what worked in a finished film, with its numbers, not what should work. Say which film showed it.
 - Short, plain sentences: Claude reads these files in every film, so each line has to earn its place.
 
