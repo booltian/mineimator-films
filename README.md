@@ -74,6 +74,9 @@ The plugin brings its server, [mineimator-mcp](https://github.com/booltian/minei
 - The example films are for learning: make your own stories with them.
 - Views can't be promised by anyone. The research says what people replayed, not what will be a hit.
 
+## Joining in
+Bug reports, ideas and code are welcome: [CONTRIBUTING.md](CONTRIBUTING.md) says how.
+
 ## Licence
 Code and texts: MIT, see [LICENSE](LICENSE). Sounds: CC0, see `sounds/LICENSES.md`. The films you make are yours; for posting them, Mojang's
 [usage guidelines](https://www.minecraft.net/en-us/usage-guidelines) apply.
