@@ -88,7 +88,6 @@ The first version had a goose from a mod in the lead. The mod's shop page said M
 - `sca` on the chicken's body makes head and wings grow with it, and the thin legs stay: that is a puffed-up hen. `sca_z` on the legs, with the body as much higher, puts it on its toes. The head comes off the body when it is pushed more than 1 unit forward
 - Three voices of the same animal at once, an octave down, are as big a surprise as a sound made for it
 - A flower in a beak lies across it, with the blossom on the side away from the camera that sees it longest; otherwise it hides the face, or looks like an X
-- In a film with a texture pack, like this one, Mine-imator shows a mob one frame late when it is switched on for the first time. At a cut `check` finds it. Switch it on 2 frames earlier, already in its new place
 - The baby chicken is one piece: act with the whole of it
 - A note every 4 frames is a step every 4 frames: feet and music can't drift apart
 - A place is worth more when it comes back with the roles swapped
