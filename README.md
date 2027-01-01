@@ -34,7 +34,7 @@ builds the set, acts the mobs with moving faces, places camera, light and sound,
 - **Draft first:** you get a small, quick version with sound in about a minute, say what to change, and only then does the slow full quality start
 
 ## Install
-You need Windows 10 or 11, a screen of 1920x1080 or more at 100% scaling, and [Claude Code](https://claude.com/claude-code). Then:
+You need Windows 10 or 11 and [Claude Code](https://claude.com/claude-code). Then:
 ```
 /plugin marketplace add booltian/mineimator-films
 /plugin install mineimator-films@mineimator-films
