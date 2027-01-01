@@ -30,7 +30,7 @@ Tested values for everything: the server's `guide` tool, by topic: `guide("posin
 ## 0. Setup, only the first time
 You do this; the user should not have to look anything up.
 1. No `mineimator` tools, or something missing: run `powershell -ExecutionPolicy Bypass -File "<this skill's folder>/scripts/setup.ps1"`. It only looks, and lists what is missing.
-2. Tell the user what it would install (uv and ffmpeg through winget, Mine-imator, 32 MB, from its GitHub page into Documents), and after their yes run it with `-Install`.
+2. Tell the user what it would install (git, uv and ffmpeg through winget, Mine-imator, 32 MB, from its GitHub page into Documents), and after their yes run it with `-Install`.
 3. Mine-imator has to be started once by hand and closed again: ask them to. New tools need a restart of Claude Code.
 4. Call `doctor`. Then `build` with the full path of `examples/mob_classroom.py`, `check`, `preview`. A picture comes back: it works.
 5. The server uses the folder Claude was started in (or `MINEIMATOR_WORK`). Make a `scenes` folder there.
@@ -62,7 +62,7 @@ Start from the nearest example instead of an empty file:
 | A quiet joke with calm acting on the normal Minecraft body: sitting, warming hands, shrugging; a campfire, snow, night and sunrise, a mob on fire; wide or upright | `examples/cold_night.py` with `snowy_wood.py`, its plan `cold_night.md` |
 | A dark mob in a dark place: a light beam, flames with a soft ring, a mob that glows by itself; or an ancient city with its cave | `examples/warden_light.py` with `ancient_city.py`, its plan `warden_light.md`. One shot, no story |
 
-Copy it to `scenes/`, change the project name (the same name overwrites the old project), and look at the empty set in a preview before anyone acts in it.
+Copy it to `scenes/`, change the project name (the same name overwrites the old project), set `SOUNDS`, where the scene has it, to the full path of this skill's `sounds` folder, and look at the empty set in a preview before anyone acts in it.
 
 ## 5. Acting
 Block first: where every mob stands at the start and end of each beat. Then bodies and heads, then arms, then legs, then faces.

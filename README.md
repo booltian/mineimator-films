@@ -34,17 +34,18 @@ builds the set, acts the mobs with moving faces, places camera, light and sound,
 - **Draft first:** you get a small, quick version with sound in about a minute, say what to change, and only then does the slow full quality start
 
 ## Install
-You need Windows 10 or 11 and [Claude Code](https://claude.com/claude-code). Then:
+You need Windows 10 or 11, [Claude Code](https://claude.com/claude-code) and git, which Claude Code gets plugins with: `winget install Git.Git`, then open a new terminal. Then:
 ```
 /plugin marketplace add booltian/mineimator-films
 /plugin install mineimator-films@mineimator-films
 ```
-Restart Claude Code in the folder your films should go to and say **"set up mineimator-films"**. It looks for what is missing (uv, ffmpeg and
+Restart Claude Code in the folder your films should go to and say **"set up mineimator-films"**. It looks for what is missing (git, uv, ffmpeg and
 [Mine-imator 2.0.2 Continuation Build 1.0.14](https://github.com/mbandersmc/Mine-imator-2.0.2-Continuation-Build/releases/tag/1.0.14), free), asks, and installs it.
 Only one thing is up to you: start Mine-imator once by hand and close it again.
 For real villages, the newest blocks and Minecraft's own sounds: Minecraft Java Edition, started once.
 
 The plugin brings its server, [mineimator-mcp](https://github.com/booltian/mineimator-mcp). By hand instead: copy `skills/mineimator-films` to `~/.claude/skills/` and add the server as its own README says.
+If you had added the server by hand before you got the plugin, run `claude mcp remove mineimator` in the folder where you did that: else two versions of it run side by side after the next update.
 
 ## Things to say
 | Say | You get |
