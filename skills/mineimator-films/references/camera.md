@@ -23,6 +23,7 @@
 - **The same side shot, wider by one each time** (`along` in `right_of_way.py`): the camera goes along at the speed of the walkers, 6 blocks away for two, 10 for five. The viewer counts without being told.
 - **Over the small one's shoulder**: camera 2.5 to 3 blocks behind it, low, the big one behind it facing us. Steps to the side read as left and right there; from the side nobody sees them.
 - **Use a composition twice with the roles swapped**: first the chicken blocks Steve, at the end the chick blocks the chicken. The second time needs no explaining.
+- **A camera that rides along**: through a mob's eyes, `p.camera("eyes", zombie["head"])`, for 2 to 3 seconds, because it sways with every step. On the whole mob, a horse or a boat it is steady and can stay longer: `guide("camera")`.
 
 ## Through a lens, on a wall
 - **Looking through a camera, window or keyhole**: a see-through picture on a surface 8 units in front of the film camera (`finder` in `hall.py`). The camera must be level and stand still.

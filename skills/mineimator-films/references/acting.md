@@ -47,6 +47,7 @@ Then **hold** 10 to 20 frames. Most bad animation is a good move without its hol
 - A grip shuts on the frame of the contact, with a sound.
 - Between two actions: `relaxed`. An `open` hand held for long looks like a glove.
 - A sword in both hands: `sword = h.both(p.item("diamond_sword"))`, then key only the sword. Look at both fists in a close-up, in the guard, at the top and at the blow.
+- **A thing that changes in the hand** (a bucket fills, a bow is drawn, a cake is eaten bite by bite): another picture on its key, `item_name=` or a sheet of your own with `item_slot=`: `guide("items")`.
 - Things held in front of the face hide it: forearm at `rot_x=-36, bend_angle_x=72`, filmed from the other side.
 - A hand at the mouth stops in front of the chin, never beside the cheek. `check` measures it; look from above when unsure.
 
