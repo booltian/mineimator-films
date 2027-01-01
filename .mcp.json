@@ -2,7 +2,7 @@
   "mcpServers": {
     "mineimator": {
       "command": "uvx",
-      "args": ["--from", "https://github.com/booltian/mineimator-mcp/archive/refs/tags/v1.34.0.zip", "mineimator-mcp"]
+      "args": ["--from", "https://github.com/booltian/mineimator-mcp/archive/refs/tags/v1.34.1.zip", "mineimator-mcp"]
     }
   }
 }

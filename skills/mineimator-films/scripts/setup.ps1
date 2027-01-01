@@ -1,6 +1,6 @@
 # Gets everything the films need. Without -Install it only looks and says what is missing.
 #   powershell -ExecutionPolicy Bypass -File setup.ps1
-#   powershell -ExecutionPolicy Bypass -File setup.ps1 -Install      installs git, uv and ffmpeg with winget and unpacks Mine-imator in Documents
+#   powershell -ExecutionPolicy Bypass -File setup.ps1 -Install      installs uv and ffmpeg with winget and unpacks Mine-imator in Documents
 param([switch]$Install, [string]$Folder = (Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Mine-imator'))
 $ErrorActionPreference = 'Stop'
 $release = 'https://api.github.com/repos/mbandersmc/Mine-imator-2.0.2-Continuation-Build/releases/tags/1.0.14'
@@ -15,7 +15,6 @@ function Test-Tool($name, $id) {
         Write-Output "OK       $name, after a restart of Claude Code"
     } else { Write-Output "MISSING  ${name}: winget install --id $id -e"; $script:missing += $name }
 }
-Test-Tool git Git.Git
 Test-Tool uv astral-sh.uv
 Test-Tool ffmpeg Gyan.FFmpeg
 

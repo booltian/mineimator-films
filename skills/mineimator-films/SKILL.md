@@ -30,7 +30,7 @@ Tested values for everything: the server's `guide` tool, by topic: `guide("posin
 ## 0. Setup, only the first time
 You do this; the user should not have to look anything up.
 1. No `mineimator` tools, or something missing: run `powershell -ExecutionPolicy Bypass -File "<this skill's folder>/scripts/setup.ps1"`. It only looks, and lists what is missing.
-2. Tell the user what it would install (git, uv and ffmpeg through winget, Mine-imator, 32 MB, from its GitHub page into Documents), and after their yes run it with `-Install`.
+2. Tell the user what it would install (uv and ffmpeg through winget, Mine-imator, 32 MB, from its GitHub page into Documents), and after their yes run it with `-Install`.
 3. Mine-imator has to be started once by hand and closed again: ask them to. New tools need a restart of Claude Code.
 4. Call `doctor`. Then `build` with the full path of `examples/mob_classroom.py`, `check`, `preview`. A picture comes back: it works.
 5. The server uses the folder Claude was started in (or `MINEIMATOR_WORK`). Make a `scenes` folder there.
